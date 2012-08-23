@@ -2,6 +2,7 @@
 
 * [The Tao of IETF - RFC 4677](http://datatracker.ietf.org/doc/rfc4677/?include_text=1)
 * [Guidelines to Authors of Internet-Drafts](http://www.ietf.org/ietf-ftp/1id-guidelines.html)
+* [Writing I-Ds and RFCs using XML RFC 2629](http://pretty-rfc.herokuapp.com/RFC2629)
 * [Checklist for Internet-Drafts (I-Ds) submitted for RFC publication](http://www.ietf.org/ID-Checklist.html)
 * [IETF Tools Wiki](http://wiki.tools.ietf.org/)
 * [IETF Critical Tools](http://www.ietf.org/tools/)
