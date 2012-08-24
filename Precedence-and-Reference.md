@@ -15,10 +15,7 @@ Already adopted by JägerMonkey, WebKit and V8 which arguably makes 3rd edition 
 * [Resource Description Framework (RDF):Concepts and Abstract Syntax](http://www.w3.org/TR/rdf-concepts/)
 * [RDF/XML Syntax Specification](http://www.w3.org/TR/rdf-syntax-grammar/)
 * [Resource Description Framework (RDF):Concepts and Abstract Syntax](http://www.w3.org/TR/rdf-concepts/)
-* [SOAP Version 1.2 Part 1: Messaging Framework](http://www.w3.org/TR/soap12-part1/)
-* [SOAP Version 1.2 Part 2: Adjuncts](http://www.w3.org/TR/soap12-part2/)
+* [A MIME Content-Type for Directory Information RFC 2425] (http://pretty-rfc.herokuapp.com/RFC2425)
 * [Schema.org Data Type](http://schema.org/DataType)
 
 
-
-[A MIME Content-Type for Directory Information RFC 2425] (http://pretty-rfc.herokuapp.com/RFC2425)
