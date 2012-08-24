@@ -1,6 +1,6 @@
 They Came, They Saw, They Conquered
 -----------------------------------
-Rome wasn't built in one day **json-schema**, from **json** Media Type for JavaScript Object Notation, itself firmly based on the ECMAScript Language Specification that came before and **schema** definitely not the first of its kind and quite like not the last. We may therefor have our pick from the blueprints at our disposal instead of trying to go against the stream and cause undue resistance.
+Rome wasn't built in one day **json-schema**, from **json** Media Type for JavaScript Object Notation, itself firmly based on the ECMAScript Language Specification that came before and **schema** definitely not the first of its kind and quite likely not going to be the last. We may have the pick of the crop from any of the blueprints at our disposal, by adapting to what we already know, instead of trying to create something new, we will level out the learning curve an facilitate adoption without undue resistance.
 
 ### JSON
 * [RFC-4627 - The application/json Media Type for JavaScript Object Notation (JSON)](http://datatracker.ietf.org/doc/rfc4627/?include_text=1)
@@ -17,5 +17,4 @@ Already adopted by JägerMonkey, WebKit and V8 which arguably makes 3rd edition 
 * [Resource Description Framework (RDF):Concepts and Abstract Syntax](http://www.w3.org/TR/rdf-concepts/)
 * [A MIME Content-Type for Directory Information RFC 2425] (http://pretty-rfc.herokuapp.com/RFC2425)
 * [Schema.org Data Type](http://schema.org/DataType)
-
 
