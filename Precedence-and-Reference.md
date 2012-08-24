@@ -5,7 +5,7 @@ Rome wasn't built in one day **json-schema**, from **json** Media Type for JavaS
 ### JSON
 * [RFC-4627 - The application/json Media Type for JavaScript Object Notation (JSON)](http://datatracker.ietf.org/doc/rfc4627/?include_text=1)
 * [ECMA-262 - ECMAScript Language Specification 3rd edition](http://www.ecma-international.org/publications/files/ECMA-ST-ARCH/ECMA-262,%203rd%20edition,%20December%201999.pdf)
-* [ECMA-262 - ECMAScript Language Specification edition 5.1](http://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf)
+* [ECMA-262 - ECMAScript Language Specification edition 5.1](http://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf)  
 Already adopted by JägerMonkey, WebKit and V8 which arguably makes 3rd edition obsolete.
 
 ### Schema
