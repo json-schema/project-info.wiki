@@ -1,7 +1,3 @@
-Welcome to the JSON Schema project-info wiki!
+This repo previously contained a description of a possible project-management approach and governance model.
 
-## Index
-### General procedures
-* [Project governance](/json-schema/project-info/wiki/Meritocratic-Governance-model)
-* [Voting](/json-schema/project-info/wiki/Voting)
-
+It was never agreed upon, let alone followed, so this repo is a stub.
